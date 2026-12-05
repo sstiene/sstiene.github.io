@@ -1,0 +1,331 @@
+---
+pagetitle: "Prof. Dr. Stefan Stiene · Intelligente Agrarsysteme · Hochschule Osnabrück"
+description: "Prof. Dr. Stefan Stiene – Professur für Intelligente Agrarsysteme an der Hochschule Osnabrück: Lehre, Forschung, Kontakt."
+---
+
+<!--
+  Persönliche Seite von Prof. Dr. Stefan Stiene (Ebene 1 der Lehr-Webseiten).
+  Zweisprachig: Inhalte mit {lang="de"} bzw. {lang="en"} markieren – immer beide Sprachen pflegen.
+  Umschalten und Hintergrund-Animation: seite.html. Layout: stil.css (gleiche Gestaltung wie
+  https://sstiene.github.io/grundlagen_der_ki/). Bauen: `quarto render` → Ordner docs/.
+-->
+
+::::::: {.kopfbereich}
+
+```{=html}
+<canvas id="netz" aria-hidden="true"></canvas>
+```
+
+:::::: {.kopf}
+
+::: {.leiste}
+```{=html}
+<a class="logo" href="https://www.hs-osnabrueck.de" target="_blank" rel="noopener"><img src="bilder/hs-logo.png" alt="Hochschule Osnabrück"></a>
+<div class="sprache" role="group" aria-label="Sprache / Language"><button type="button" data-l="de" aria-pressed="true">DE</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+```
+:::
+
+[Hochschule Osnabrück · Intelligente Agrarsysteme]{.kicker lang="de"}
+[Osnabrück University of Applied Sciences · Intelligent Agricultural Systems]{.kicker lang="en"}
+
+# Prof. Dr. [Stefan Stiene]{.verlauf}
+
+::: {.unter lang="de"}
+Ich forsche und lehre zu Künstlicher Intelligenz und Robotik in der Landwirtschaft – von der autonomen Navigation mobiler Roboter über die Verarbeitung von 3D-Daten bis zu KI-Systemen, die auf dem Feld zuverlässig arbeiten.
+:::
+
+::: {.unter lang="en"}
+My research and teaching focus on artificial intelligence and robotics in agriculture – from autonomous navigation of mobile robots and 3D data processing to AI systems that work reliably in the field.
+:::
+
+::: {.fakten}
+[🎓 Professur Intelligente Agrarsysteme](https://www.hs-osnabrueck.de/prof-dr-stefan-stiene/){lang="de"}[🎓 Professor of Intelligent Agricultural Systems](https://www.hs-osnabrueck.de/prof-dr-stefan-stiene/){lang="en"}
+[🚜 Agro-Technicum, Campus Westerberg](https://www.hs-osnabrueck.de/agro-technicum/)
+[🤝 DFKI · Smart Agriculture Technologies](https://www.dfki.de/web/anwendungen-industrie/kompetenzzentren/smart-agriculture-technologies)
+:::
+
+::: {.knoepfe-kopf}
+[✉ E-Mail](mailto:s.stiene@hs-osnabrueck.de){.k-hell}
+[LinkedIn](https://www.linkedin.com/in/stefan-stiene/){.k-rand}
+[Google Scholar](https://scholar.google.de/citations?user=BXOC68oAAAAJ&hl=en){.k-rand}
+:::
+
+::: {.lehre-kopf}
+## Lehre {#lehre-titel lang="de"}
+## Teaching {#teaching-titel lang="en"}
+
+[Vorlesungsmaterialien sind offen lizenziert (CC BY 4.0) und auch für andere Lehrende nutzbar.]{.einleitung lang="de"}
+[Lecture materials are openly licensed (CC BY 4.0) and can be reused by other lecturers.]{.einleitung lang="en"}
+:::
+
+::::::
+
+:::::::
+
+:::::::: {.inhalt}
+
+<!-- ======================= Lehre ======================= -->
+
+::::::: {.abschnitt #lehre}
+
+:::::: {.gitter}
+
+::::: {.kachel .fertig}
+:::: {.kopfzeile}
+[]{.nr .i-netz}
+
+::: {.titel}
+[Vorlesung · Bachelor]{.num lang="de"}[Lecture · Bachelor]{.num lang="en"}
+
+### Grundlagen der Künstlichen Intelligenz {lang="de"}
+### Foundations of Artificial Intelligence {lang="en"}
+:::
+::::
+
+[Von den ersten Modellen bis zu Sprachmodellen und Agenten – 12 Kapitel mit interaktiven Folien, Lernskript und KI-Tutor, mit Beispielen aus der Landwirtschaft.]{.themen lang="de"}
+[From first models to language models and agents – 12 chapters with interactive slides, study notes and an AI tutor, with examples from agriculture.]{.themen lang="en"}
+
+::: {.chips}
+[12 Kapitel]{.b lang="de"}[12 chapters]{.b lang="en"}
+[DE · EN]{.b}
+[CC BY 4.0]{.c}
+:::
+
+::: {.links}
+[▶ Zur Vorlesung](https://sstiene.github.io/grundlagen_der_ki/){.haupt lang="de"}[▶ Open lecture](https://sstiene.github.io/grundlagen_der_ki/){.haupt lang="en"}
+[GitHub](https://github.com/sstiene/grundlagen_der_ki)
+:::
+:::::
+
+::::: {.kachel .fertig}
+:::: {.kopfzeile}
+[]{.nr .i-paper}
+
+::: {.titel}
+[Seminar · Master]{.num lang="de"}[Seminar · Master]{.num lang="en"}
+
+### Fachseminar: Wissenschaftliches Arbeiten {lang="de"}
+### Specialist Seminar: Academic Research and Writing {lang="en"}
+:::
+::::
+
+[Publizieren, Literaturrecherche, Schreiben und Begutachten – jeweils mit den Möglichkeiten und Regeln von KI. Aufgebaut wie eine kleine wissenschaftliche Konferenz.]{.themen lang="de"}
+[Publishing, literature search, writing and reviewing – each with the opportunities and rules of AI. Organised like a small scientific conference.]{.themen lang="en"}
+
+::: {.chips}
+[4 Kapitel]{.b lang="de"}[4 chapters]{.b lang="en"}
+[DE · EN]{.b}
+[CC BY 4.0]{.c}
+:::
+
+::: {.links}
+[▶ Zur Veranstaltung](https://sstiene.github.io/fachseminar/){.haupt lang="de"}[▶ Open seminar](https://sstiene.github.io/fachseminar/){.haupt lang="en"}
+[Modulbeschreibung](https://www.hs-osnabrueck.de/module/11m0515/){lang="de"}[Module description](https://www.hs-osnabrueck.de/module/11m0515/){lang="en"}
+[GitHub](https://github.com/sstiene/fachseminar)
+:::
+:::::
+
+::::: {.kachel .bald}
+[In Vorbereitung]{.band lang="de"}[Coming soon]{.band lang="en"}
+
+:::: {.kopfzeile}
+[]{.nr .i-llm}
+
+::: {.titel}
+[Vorlesung · Master]{.num lang="de"}[Lecture · Master]{.num lang="en"}
+
+### Fortgeschrittene Künstliche Intelligenz {lang="de"}
+### Advanced Artificial Intelligence {lang="en"}
+:::
+::::
+
+[Die Materialien werden nach und nach online gestellt.]{.themen lang="de"}
+[Materials will be published step by step.]{.themen lang="en"}
+
+::: {.bald-hinweis}
+[]{.puls}[In Vorbereitung]{lang="de"}[In preparation]{lang="en"}
+:::
+:::::
+
+::::: {.kachel .bald}
+[In Vorbereitung]{.band lang="de"}[Coming soon]{.band lang="en"}
+
+:::: {.kopfzeile}
+[]{.nr .i-robo}
+
+::: {.titel}
+[Vorlesung · Bachelor]{.num lang="de"}[Lecture · Bachelor]{.num lang="en"}
+
+### Agrarrobotik {lang="de"}
+### Agricultural Robotics {lang="en"}
+:::
+::::
+
+[Die Materialien werden nach und nach online gestellt.]{.themen lang="de"}
+[Materials will be published step by step.]{.themen lang="en"}
+
+::: {.bald-hinweis}
+[]{.puls}[In Vorbereitung]{lang="de"}[In preparation]{lang="en"}
+:::
+:::::
+
+::::::
+
+::: {.weitere}
+[**Weitere Module:** Autonome mobile Arbeitsmaschinen · Agriculture Systems Project]{lang="de"}
+[**Further modules:** Autonomous Mobile Work Machines · Agriculture Systems Project]{lang="en"}
+:::
+
+:::::::
+
+<!-- ======================= Forschung ======================= -->
+
+::::::: {.abschnitt #forschung}
+
+## Forschung {#forschung-titel lang="de"}
+## Research {#research-titel lang="en"}
+
+:::::: {.zweispaltig}
+
+::::: {.karte}
+### Arbeitsgruppe Intelligente Agrarsysteme {lang="de"}
+### Intelligent Agricultural Systems group {lang="en"}
+
+::: {lang="de"}
+Die Arbeitsgruppe erforscht KI und Robotik im Anwendungsfeld der Agri-Food-Domäne. Schwerpunkte sind die autonome Navigation mobiler Roboter, die Verarbeitung von 3D-Daten und KI-Methoden für die Landwirtschaft – erprobt am Agro-Technicum und auf dem Feld.
+:::
+
+::: {lang="en"}
+The group researches AI and robotics for the agri-food domain. Focus areas are autonomous navigation of mobile robots, 3D data processing and AI methods for agriculture – tested at the Agro-Technicum and in the field.
+:::
+
+[Themen]{.label lang="de"}[Topics]{.label lang="en"}
+
+::: {.chips}
+[Navigation und Umfeldwahrnehmung autonomer Systeme]{.b lang="de"}[Navigation and environment perception of autonomous systems]{.b lang="en"}
+[KI-Agenten in Landwirtschaft und Robotik]{.b lang="de"}[AI agents in agriculture and robotics]{.b lang="en"}
+:::
+
+[Weitere aktuelle Themen der AG – z. B. Gaussian Splatting für Robotersimulation, ein Ground-Truth-Testfeld für Agrarroboter oder Anomalieerkennung in Kleegras – sind auf der Seite der Arbeitsgruppe beschrieben.]{lang="de"}
+[Further current topics of the group – e.g. Gaussian splatting for robot simulation, a ground-truth test field for agricultural robots or anomaly detection in grass-clover meadows – are described on the group's website.]{lang="en"}
+
+::: {.links .absatz}
+[▶ Forschungsthemen der AG](https://hs-os-ag-intelligente-agrarsysteme.github.io/){.haupt lang="de"}[▶ Research topics of the group](https://hs-os-ag-intelligente-agrarsysteme.github.io/){.haupt lang="en"}
+:::
+
+[Projekte]{.label lang="de"}[Projects]{.label lang="en"}
+
+::: {.links .absatz}
+[KI-Reallabor Agrar](https://www.rl-agrar.de/)
+[agrifoodTEF](https://www.agrifoodtef.de/)
+[ZERN – Zukunft Ernährung Niedersachsen](https://zern-verbund.de/)
+[LeGreNi (ZERN)](https://zern-verbund.de/e/)
+[EIRIS](https://www.agrotech-valley.de/projekte/eiris/)
+[Soil4Climate](https://hs-os-ag-intelligente-agrarsysteme.github.io/topics/soil4climate)
+[punktGENAU](https://hs-os-ag-intelligente-agrarsysteme.github.io/topics/punktgenau)
+[Plant-Phenotyper-5](https://www.hs-osnabrueck.de/forschung/recherche/laboreinrichtungen-und-versuchsbetriebe/labor-fuer-hochfrequenztechnik-und-mobilkommunikation/projekte/plant-phenotyper-5/)
+:::
+
+[Publikationen]{.label lang="de"}[Publications]{.label lang="en"}
+
+::: {.links}
+[Google Scholar](https://scholar.google.de/citations?user=BXOC68oAAAAJ&hl=en)
+:::
+:::::
+
+::::: {.karte}
+### Werdegang {lang="de"}
+### Career {lang="en"}
+
+::: {.zeitleiste lang="de"}
+- [seit 2024]{.jahr} Gründer von simmetry.ai
+- [seit 2021]{.jahr} Professor für Intelligente Agrarsysteme, Hochschule Osnabrück
+- [seit 2016]{.jahr} Leiter des DFKI-Kompetenzzentrums Smart Agriculture Technologies
+- [2011–2021]{.jahr} Senior Researcher und Teamleiter am DFKI
+- [2009–2010]{.jahr} ROSEN
+- [2009]{.jahr} Promotion in Informatik, Universität Osnabrück (Prof. Joachim Hertzberg)
+- [2001–2006]{.jahr} Studium der Informatik, Universität Osnabrück
+:::
+
+::: {.zeitleiste lang="en"}
+- [since 2024]{.jahr} Founder of simmetry.ai
+- [since 2021]{.jahr} Professor of Intelligent Agricultural Systems, Osnabrück University of Applied Sciences
+- [since 2016]{.jahr} Head of the DFKI Competence Center Smart Agriculture Technologies
+- [2011–2021]{.jahr} Senior researcher and team leader at DFKI
+- [2009–2010]{.jahr} ROSEN
+- [2009]{.jahr} PhD in computer science, Osnabrück University (Prof. Joachim Hertzberg)
+- [2001–2006]{.jahr} Computer science studies, Osnabrück University
+:::
+:::::
+
+::::::
+
+:::::::
+
+<!-- ======================= Abschlussarbeiten ======================= -->
+<!-- TODO: aktuelle Abschlussarbeiten als Liste ergänzen, sobald vorhanden -->
+
+::::::: {.abschnitt #abschlussarbeiten}
+
+::::: {.mitmachen}
+:::: {.text}
+### 🎓 Abschlussarbeiten {lang="de"}
+### 🎓 Theses {lang="en"}
+
+[Sie interessieren sich für eine Bachelor- oder Masterarbeit zu KI oder Robotik in der Landwirtschaft? Schreiben Sie mir – gern mit einer kurzen Beschreibung Ihrer Interessen und Vorkenntnisse.]{lang="de"}
+[Interested in a bachelor's or master's thesis on AI or robotics in agriculture? Write to me – ideally with a short description of your interests and background.]{lang="en"}
+::::
+
+::: {.knoepfe}
+[✉ Anfrage senden](mailto:s.stiene@hs-osnabrueck.de?subject=Abschlussarbeit){.k .haupt lang="de"}[✉ Send enquiry](mailto:s.stiene@hs-osnabrueck.de?subject=Thesis){.k .haupt lang="en"}
+:::
+:::::
+
+:::::::
+
+<!-- ======================= Kontakt ======================= -->
+
+::::::: {.abschnitt #kontakt}
+
+## Kontakt {lang="de"}
+## Contact {lang="en"}
+
+:::::: {.kontakt}
+
+::: {.tipp}
+[Adresse]{.label lang="de"}[Address]{.label lang="en"}
+
+Hochschule Osnabrück\
+[Fakultät Ingenieurwissenschaften und Informatik]{lang="de"}[Faculty of Engineering and Computer Science]{lang="en"}\
+Sedanstraße 26, 49076 Osnabrück\
+[Raum]{lang="de"}[Room]{lang="en"} SO 0003
+:::
+
+::: {.tipp}
+[Erreichbarkeit]{.label lang="de"}[Get in touch]{.label lang="en"}
+
+✉ [s.stiene@hs-osnabrueck.de](mailto:s.stiene@hs-osnabrueck.de)\
+☎ [+49 541 969-2190](tel:+495419692190)\
+[Sprechstunde nach Vereinbarung]{lang="de"}[Office hours by appointment]{lang="en"}
+:::
+
+::: {.tipp}
+[Profile]{.label lang="de"}[Profiles]{.label lang="en"}
+
+[Profil an der Hochschule Osnabrück](https://www.hs-osnabrueck.de/prof-dr-stefan-stiene/){lang="de"}[Profile at Osnabrück University of Applied Sciences](https://www.hs-osnabrueck.de/prof-dr-stefan-stiene/){lang="en"}\
+[LinkedIn](https://www.linkedin.com/in/stefan-stiene/)\
+[Google Scholar](https://scholar.google.de/citations?user=BXOC68oAAAAJ&hl=en)\
+[vCard](https://free.qr1.at/vcard/stefan_stiene)
+:::
+
+::::::
+
+:::::::
+
+::::::::
+
+::: {.fuss}
+[© 2026 Prof. Dr. Stefan Stiene, Hochschule Osnabrück]{lang="de"}[© 2026 Prof. Dr. Stefan Stiene, Osnabrück University of Applied Sciences]{lang="en"}
+[Keine Cookies, keine externen Inhalte; die Sprachwahl bleibt in Ihrem Browser.]{lang="de"}[No cookies, no external content; your language choice stays in your browser.]{lang="en"}
+[Quellcode auf GitHub](https://github.com/sstiene/sstiene.github.io){lang="de"}[Source on GitHub](https://github.com/sstiene/sstiene.github.io){lang="en"}
+:::

@@ -1,0 +1,44 @@
+<script>
+/* ---------- Sprache DE/EN: gleicher Schlüssel wie die Vorlesungs-Übersichten (uebersichtLang) ---------- */
+(function () {
+  let L = (navigator.language || 'de').startsWith('de') ? 'de' : 'en';
+  try { L = localStorage.getItem('uebersichtLang') || L; } catch (e) {}
+  function setze(l) {
+    L = l; document.documentElement.lang = l;
+    document.querySelectorAll('.sprache button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l));
+  }
+  document.querySelectorAll('.sprache button').forEach(b => b.onclick = () => {
+    setze(b.dataset.l); try { localStorage.setItem('uebersichtLang', L); } catch (e) {}
+  });
+  setze(L);
+  document.querySelectorAll('.kachel').forEach((k, i) => setTimeout(() => k.classList.add('da'), 60 + i * 55));
+})();
+
+/* ---------- Hintergrund: langsam treibendes neuronales Netz (wie grundlagen_der_ki/index.html) ---------- */
+(function () {
+  const c = document.getElementById('netz'); if (!c) return;
+  const x = c.getContext('2d');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, P = [];
+  function size() {
+    const r = c.getBoundingClientRect(), s = window.devicePixelRatio || 1;
+    W = r.width; H = r.height; c.width = W * s; c.height = H * s; x.setTransform(s, 0, 0, s, 0, 0);
+    const n = Math.round(Math.min(90, W * H / 11000));
+    P = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: 1.2 + Math.random() * 1.8 }));
+  }
+  function frame() {
+    x.clearRect(0, 0, W, H);
+    for (let i = 0; i < P.length; i++) {
+      const a = P[i];
+      if (!still) { a.x += a.vx; a.y += a.vy; if (a.x < 0 || a.x > W) a.vx *= -1; if (a.y < 0 || a.y > H) a.vy *= -1; }
+      for (let j = i + 1; j < P.length; j++) {
+        const b = P[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 130) { x.strokeStyle = `rgba(160,225,255,${(1 - d / 130) * .45})`; x.lineWidth = 1; x.beginPath(); x.moveTo(a.x, a.y); x.lineTo(b.x, b.y); x.stroke(); }
+      }
+      x.fillStyle = 'rgba(210,240,255,.9)'; x.beginPath(); x.arc(a.x, a.y, a.r, 0, 7); x.fill();
+    }
+    if (!still) requestAnimationFrame(frame);
+  }
+  size(); frame(); addEventListener('resize', () => { size(); if (still) frame(); });
+})();
+</script>

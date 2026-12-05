@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages: Branch main, Ordner /docs
+  resources:
+    - .nojekyll
+
+website:
+  title: "Prof. Dr. Stefan Stiene"
+  site-url: "https://sstiene.github.io/"
+
+format:
+  html:
+    minimal: true           # kein Bootstrap – eigenes Layout wie die Vorlesungs-Übersicht
+    theme: none
+    css: stil.css
+    lang: de
+    toc: false
+    anchor-sections: false
+    include-in-header:
+      text: |
+        <script>try{var l=localStorage.getItem('uebersichtLang');if(l)document.documentElement.lang=l;else if(!(navigator.language||'de').startsWith('de'))document.documentElement.lang='en';}catch(e){}</script>
+    include-after-body: seite.html
