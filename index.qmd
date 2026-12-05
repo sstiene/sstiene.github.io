@@ -110,11 +110,11 @@ My research and teaching focus on artificial intelligence and robotics in agricu
 :::
 ::::
 
-[Publizieren, Literaturrecherche, Schreiben und Begutachten – jeweils mit den Möglichkeiten und Regeln von KI. Aufgebaut wie eine kleine wissenschaftliche Konferenz.]{.themen lang="de"}
-[Publishing, literature search, writing and reviewing – each with the opportunities and rules of AI. Organised like a small scientific conference.]{.themen lang="en"}
+[Publizieren, Literaturrecherche, Schreiben, Begutachten und Präsentieren – jeweils mit den Möglichkeiten und Regeln von KI. Aufgebaut wie eine kleine wissenschaftliche Konferenz.]{.themen lang="de"}
+[Publishing, literature search, writing, reviewing and presenting – each with the opportunities and rules of AI. Organised like a small scientific conference.]{.themen lang="en"}
 
 ::: {.chips}
-[4 Kapitel]{.b lang="de"}[4 chapters]{.b lang="en"}
+[5 Kapitel]{.b lang="de"}[5 chapters]{.b lang="en"}
 [DE · EN]{.b}
 [CC BY 4.0]{.c}
 :::
@@ -123,6 +123,33 @@ My research and teaching focus on artificial intelligence and robotics in agricu
 [▶ Zur Veranstaltung](https://sstiene.github.io/fachseminar/){.haupt lang="de"}[▶ Open seminar](https://sstiene.github.io/fachseminar/){.haupt lang="en"}
 [Modulbeschreibung](https://www.hs-osnabrueck.de/module/11m0515/){lang="de"}[Module description](https://www.hs-osnabrueck.de/module/11m0515/){lang="en"}
 [GitHub](https://github.com/sstiene/fachseminar)
+:::
+:::::
+
+::::: {.kachel .fertig}
+:::: {.kopfzeile}
+[]{.nr .i-team}
+
+::: {.titel}
+[Projekt · Bachelor]{.num lang="de"}[Project · Bachelor]{.num lang="en"}
+
+### Agricultural Systems Project
+:::
+::::
+
+[Ein Semester im Team an einer echten Aufgabe aus der Agrarsystemtechnik – mit KI oder Robotik, von der Hypothese über die Umsetzung bis zur Projektmesse.]{.themen lang="de"}
+[One semester as a team on a real task from agricultural systems technology – with AI or robotics, from hypothesis and implementation to the project fair.]{.themen lang="en"}
+
+::: {.chips}
+[Teamprojekt]{.b lang="de"}[Team project]{.b lang="en"}
+[15 ECTS]{.b}
+[DE · EN]{.b}
+:::
+
+::: {.links}
+[▶ Zum Projekt](https://sstiene.github.io/agriculture_systems_project/){.haupt lang="de"}[▶ Open project page](https://sstiene.github.io/agriculture_systems_project/){.haupt lang="en"}
+[Modulbeschreibung](https://www.hs-osnabrueck.de/module/11b2147/){lang="de"}[Module description](https://www.hs-osnabrueck.de/module/11b2147/){lang="en"}
+[GitHub](https://github.com/sstiene/agriculture_systems_project)
 :::
 :::::
 
@@ -170,12 +197,30 @@ My research and teaching focus on artificial intelligence and robotics in agricu
 :::
 :::::
 
+::::: {.kachel .bald}
+[In Vorbereitung]{.band lang="de"}[Coming soon]{.band lang="en"}
+
+:::: {.kopfzeile}
+[]{.nr .i-nav}
+
+::: {.titel}
+[Vorlesung · Master]{.num lang="de"}[Lecture · Master]{.num lang="en"}
+
+### Autonome mobile Arbeitsmaschinen {lang="de"}
+### Autonomous Mobile Machines {lang="en"}
+:::
+::::
+
+[ROS, Sensorik, Navigation, Umgebungswahrnehmung und Simulation. Die Materialien werden nach und nach online gestellt.]{.themen lang="de"}
+[ROS, sensors, navigation, environment perception and simulation. Materials will be published step by step.]{.themen lang="en"}
+
+::: {.bald-hinweis}
+[]{.puls}[In Vorbereitung]{lang="de"}[In preparation]{lang="en"}
+:::
+:::::
+
 ::::::
 
-::: {.weitere}
-[**Weitere Module:** Autonome mobile Arbeitsmaschinen · Agriculture Systems Project]{lang="de"}
-[**Further modules:** Autonomous Mobile Work Machines · Agriculture Systems Project]{lang="en"}
-:::
 
 :::::::
 
@@ -299,7 +344,7 @@ The group researches AI and robotics for the agri-food domain. Focus areas are a
 Hochschule Osnabrück\
 [Fakultät Ingenieurwissenschaften und Informatik]{lang="de"}[Faculty of Engineering and Computer Science]{lang="en"}\
 Sedanstraße 26, 49076 Osnabrück\
-[Raum]{lang="de"}[Room]{lang="en"} SO 0003
+[Raum]{lang="de"}[Room]{lang="en"} SO 0007
 :::
 
 ::: {.tipp}
