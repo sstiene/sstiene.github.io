@@ -242,7 +242,7 @@ The group researches AI and robotics for the agri-food domain. Focus areas are a
 - [seit 2021]{.jahr} Professor für Intelligente Agrarsysteme, Hochschule Osnabrück
 - [seit 2016]{.jahr} Leiter des DFKI-Kompetenzzentrums Smart Agriculture Technologies
 - [2011–2021]{.jahr} Senior Researcher und Teamleiter am DFKI
-- [2009–2010]{.jahr} ROSEN
+- [2009–2010]{.jahr} ROSEN Technology and Research Center GmbH
 - [2009]{.jahr} Promotion in Informatik, Universität Osnabrück (Prof. Joachim Hertzberg)
 - [2001–2006]{.jahr} Studium der Informatik, Universität Osnabrück
 :::
@@ -252,7 +252,7 @@ The group researches AI and robotics for the agri-food domain. Focus areas are a
 - [since 2021]{.jahr} Professor of Intelligent Agricultural Systems, Osnabrück University of Applied Sciences
 - [since 2016]{.jahr} Head of the DFKI Competence Center Smart Agriculture Technologies
 - [2011–2021]{.jahr} Senior researcher and team leader at DFKI
-- [2009–2010]{.jahr} ROSEN
+- [2009–2010]{.jahr} ROSEN Technology and Research Center GmbH
 - [2009]{.jahr} PhD in computer science, Osnabrück University (Prof. Joachim Hertzberg)
 - [2001–2006]{.jahr} Computer science studies, Osnabrück University
 :::
