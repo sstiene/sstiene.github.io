@@ -93,6 +93,7 @@ My research and teaching focus on artificial intelligence and robotics in agricu
 
 ::: {.links}
 [▶ Zur Vorlesung](https://sstiene.github.io/grundlagen_der_ki/){.haupt lang="de"}[▶ Open lecture](https://sstiene.github.io/grundlagen_der_ki/){.haupt lang="en"}
+[Modulbeschreibung](https://www.hs-osnabrueck.de/module/11b2011/){lang="de"}[Module description](https://www.hs-osnabrueck.de/module/11b2011/){lang="en"}
 [GitHub](https://github.com/sstiene/grundlagen_der_ki)
 :::
 :::::
